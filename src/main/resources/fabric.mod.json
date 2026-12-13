@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "coordschat",
+  "version": "${version}",
+  "name": "Coords Chat",
+  "description": "Scrivi {x} {y} {z} in chat e vengono sostituiti con le tue coordinate.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["it.coordschat.CoordsChat"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
